@@ -1,6 +1,6 @@
 # Privacy Policy for Packing List
 
-**Effective date:** 20 September 2026
+**Effective date:** 30 November 2026
 
 Packing List is an Android app for organising the things you pack for trips. This policy explains what information the app handles and where it goes. The short version: everything you enter stays on your device, and the app makes no network requests other than checking for app updates.
 
@@ -8,7 +8,11 @@ Packing List is an Android app for organising the things you pack for trips. Thi
 
 The packing lists, items and tags you create are stored only on your device, in the app's private local storage. They are never sent to the developer or to any third party. There are no user accounts, and nothing is synced to a server.
 
-Your data is removed when you uninstall the app or clear its storage from Android settings. There is no copy anywhere else, so it cannot be recovered afterwards.
+Your data is removed when you uninstall the app or clear its storage from Android settings. Unless you exported a backup, there is no copy anywhere else, so it cannot be recovered afterwards.
+
+## Backups
+
+You can save a backup of your lists, items and groups as a file and send it to an app you choose, such as WhatsApp, email or Drive. From there, that app's own privacy policy applies. To restore a backup, you pick the file and the app reads it.
 
 ## Update checks
 
@@ -23,7 +27,7 @@ No other network requests are made.
 - It does not collect analytics or usage statistics.
 - It does not show advertising.
 - It does not use crash reporting or tracking software.
-- It does not access your contacts, location, camera, microphone, photos or files.
+- It does not access your contacts, location, camera, microphone or photos.
 - It does not require you to create an account or sign in.
 
 The app requests no permission that gives access to personal data. Internet access is used solely for the update checks described above; the remaining entries in its Android manifest come from the app framework and are not used to read anything of yours.
