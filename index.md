@@ -6,7 +6,7 @@ Packing List is an Android app for organising the things you pack for trips. Thi
 
 ## Information you enter
 
-The packing lists, items and tags you create are stored only on your device, in the app's private local storage. They are never sent to the developer or to any third party. There are no user accounts, and nothing is synced to a server.
+The packing lists, items and groups you create are stored only on your device, in the app's private local storage. They are never sent to the developer or to any third party. There are no user accounts, and nothing is synced to a server.
 
 Your data is removed when you uninstall the app or clear its storage from Android settings. Unless you exported a backup, there is no copy anywhere else, so it cannot be recovered afterwards.
 
